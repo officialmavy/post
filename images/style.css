@@ -1,0 +1,193 @@
+@import url("https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* ### Primary */
+
+  --Blue-100: #e0e8ff;
+  --Blue-700: rgb(56, 41, 224);
+
+  /* ### Neutral */
+
+  --Blue-50: #f5f7ff;
+  --Gray-600: hsl(224, 23%, 55%);
+  --Blue-950: hsl(223, 47%, 23%);
+  /* font-family: "Red Hat Display", sans-serif; */
+}
+body {
+  font-family: "Red Hat Display", sans-serif;
+  background-color: var(--Blue-100);
+  background-image: url(./pattern-background-mobile.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+  width:100%;
+  padding: 1rem;
+}
+.container {
+  margin: 2rem;
+  background-color: #ffffff;
+  max-width: 100%;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: auto;
+  border-radius: 15px;
+  padding-bottom: 1rem;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
+}
+.container .illustrator {
+  max-width: 100%;
+  width: 100%;
+  border-radius: 15px 15px 0px 0px;
+}
+.device {
+  max-width: 100%;
+  display: inline-block;
+  width: 66%;
+  text-align: center;
+  color: var(--Gray-600);
+  padding-bottom: 1rem;
+}
+.wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  align-items: center;
+  margin: 10px 0;
+  background-color: var(--Blue-50);
+  padding: 6px;
+  border-radius: 10px;
+  width: 80%;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.wrapper h3 {
+  font-weight: 700;
+}
+.wrapper,
+h3,
+p,
+a {
+  font-size: 16px;
+}
+.wrapper a {
+  color: var(--Blue-700);
+  font-weight: 700;
+}
+.wrapper span p {
+  color: var(--Gray-600);
+  font-size: 15px !important;
+}
+.container h1 {
+  font-size: 27px;
+  padding: 20px 0;
+  font-weight: 900;
+  color: var(--Blue-950);
+}
+.container button {
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+  background-color: var(--Blue-700);
+  color: var(--Blue-50);
+  width: 80%;
+  margin: 10px 0;
+  box-shadow: rgb(56, 41, 224) 0px 20px 30px -10px;
+}
+.cancel-btn {
+  font-weight: 700;
+  color: var(--Blue-950);
+  padding: 15px 0;
+}
+
+@media only screen and (min-width:321px){
+    body {
+  font-family: "Red Hat Display", sans-serif;
+  background-color: var(--Blue-100);
+  background-image: url(./pattern-background-mobile.svg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  overflow-x: hidden;
+}
+.container {
+  margin: 1rem;
+  background-color: #ffffff;
+  max-width: 100%;
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: auto;
+  border-radius: 15px;
+  padding-bottom: 1rem;
+  box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
+}
+.container .illustrator {
+  max-width: 100%;
+  width: 100%;
+  border-radius: 15px 15px 0px 0px;
+}
+.device {
+  max-width: 100%;
+  display: inline-block;
+  width: 78%;
+  text-align: center;
+  color: var(--Gray-600);
+  padding-bottom: 1rem;
+}
+.wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 1.5rem;
+  align-items: center;
+  margin: 10px 0;
+  background-color: var(--Blue-50);
+  padding: 6px;
+  border-radius: 10px;
+  width: 80%;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.wrapper h3 {
+  font-weight: 700;
+}
+.annaual{
+    white-space: nowrap;
+}
+.wrapper a {
+  color: var(--Blue-700);
+  font-weight: 700;
+}
+.wrapper span p {
+  color: var(--Gray-600);
+  font-size: 15px !important;
+}
+.container h1 {
+  font-size: 27px;
+  padding: 20px 0;
+  font-weight: 900;
+  color: var(--Blue-950);
+}
+.container button {
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+  background-color: var(--Blue-700);
+  color: var(--Blue-50);
+  width: 80%;
+  margin: 10px 0;
+  box-shadow: rgb(56, 41, 224) 0px 20px 30px -10px;
+}
+.cancel-btn {
+  font-weight: 700;
+  color: var(--Blue-950);
+  padding: 15px 0;
+}
+}
